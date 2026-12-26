@@ -1,0 +1,9 @@
+# Dock launchers, in order. Columns: file-stem<TAB>desktop-ids (comma-separated, first found wins)
+# A launcher is only added when one of its desktop files is installed.
+terminal	xfce4-terminal.desktop
+files	thunar.desktop
+brave	brave-browser.desktop,com.brave.Browser.desktop
+spotify	spotify.desktop,spotify-launcher.desktop,com.spotify.Client.desktop
+vscode	code.desktop,visual-studio-code.desktop,com.visualstudio.code.desktop
+steam	steam.desktop
+discord	discord.desktop,com.discordapp.Discord.desktop

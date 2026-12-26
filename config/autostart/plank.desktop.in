@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Plank
+Comment=Bottom dock for the xfce4-panel rice
+Exec=plank
+Icon=plank
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+X-XFCE-Autostart-Override=true
