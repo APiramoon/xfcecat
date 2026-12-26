@@ -1,0 +1,25 @@
+# Super-key bindings for xfce4-panel-rice.
+# Columns: kind<TAB>key<TAB>action
+#   cmd = xfce4-keyboard-shortcuts /commands/custom/<key> (runs a command)
+#   wm  = xfce4-keyboard-shortcuts /xfwm4/custom/<key>   (xfwm4 action name)
+# Lines starting with '#' and blank lines are ignored.
+cmd	Super_L	xfce4-popup-whiskermenu
+cmd	<Super>Return	exo-open --launch TerminalEmulator
+cmd	<Super>e	exo-open --launch FileManager
+cmd	<Super>space	xfce4-appfinder
+cmd	<Super>l	xflock4
+wm	<Super>d	show_desktop_key
+wm	<Super>Tab	switch_window_key
+wm	<Super>1	workspace_1_key
+wm	<Super>2	workspace_2_key
+wm	<Super>3	workspace_3_key
+wm	<Super>4	workspace_4_key
+wm	<Super><Shift>1	move_window_workspace_1_key
+wm	<Super><Shift>2	move_window_workspace_2_key
+wm	<Super><Shift>3	move_window_workspace_3_key
+wm	<Super><Shift>4	move_window_workspace_4_key
+wm	<Super>Left	tile_left_key
+wm	<Super>Right	tile_right_key
+wm	<Super>Up	maximize_window_key
+wm	<Super>Down	hide_window_key
+wm	<Super>q	close_window_key

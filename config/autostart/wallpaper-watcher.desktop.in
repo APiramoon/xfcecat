@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Wallpaper Panel Colors
+Comment=Recolor the xfce4-panel rice from the current wallpaper
+Exec=@APP_DIR@/scripts/wallpaper-watcher.sh
+Icon=preferences-desktop-color
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+X-XFCE-Autostart-Override=true
